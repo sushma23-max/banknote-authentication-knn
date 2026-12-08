@@ -55,7 +55,7 @@ The dataset contains four input features and one target variable.
 The K-Nearest Neighbors algorithm was used for binary classification.
 
 - Algorithm: K-Nearest Neighbors (KNN)
-- Final selected K value: 5
+- Final selected K value: 1
 - Scaling technique: StandardScaler
 - Model saving: Joblib
 
